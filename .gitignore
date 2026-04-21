@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+.vscode/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python bytecode / caches
+__pycache__/
+
+# Python virtual environments
+myenvpy/
+.venv/
+venv/
+env/
+ENV/
+
+# Env files
+.env
+.env.*
